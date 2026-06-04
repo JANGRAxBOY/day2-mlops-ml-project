@@ -1,0 +1,23 @@
+artifact_path: file:D:/Day2ML_Model/mlruns/0/models/m-fc7f78bbf3b54224952f8982a52aca12/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-fc7f78bbf3b54224952f8982a52aca12
+model_size_bytes: 55993
+model_uuid: m-fc7f78bbf3b54224952f8982a52aca12
+prompts: null
+run_id: 5d290da1f5884d028c97f40f5429ad45
+utc_time_created: '2026-06-04 05:18:59.539579'
